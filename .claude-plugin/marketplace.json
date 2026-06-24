@@ -1,0 +1,13 @@
+{
+  "name": "looper-pack-marketplace",
+  "owner": {
+    "name": "Machine King Labs"
+  },
+  "plugins": [
+    {
+      "name": "looper-pack",
+      "source": "./",
+      "description": "Loop engineering for Claude Code: turn any request into a bounded, self-verifying agent loop — design it, build it into a one-command skill, discover what's worth looping, and audit existing loops. Fuses the 'write loops, not prompts' method with the Loop Library's rigor (named terminal states, no-progress stops, independent verification)."
+    }
+  ]
+}

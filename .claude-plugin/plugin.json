@@ -1,0 +1,19 @@
+{
+  "name": "looper-pack",
+  "version": "1.0.0",
+  "description": "Loop engineering for Claude Code: turn any request into a bounded, self-verifying agent loop — design it, build it into a one-command skill, discover what's worth looping, and audit existing loops. Fuses the 'write loops, not prompts' method with the Loop Library's rigor (named terminal states, no-progress stops, independent verification).",
+  "author": {
+    "name": "Machine King Labs"
+  },
+  "keywords": [
+    "loop",
+    "loops",
+    "loop-engineering",
+    "automation",
+    "agent",
+    "orchestration",
+    "verification",
+    "schedule",
+    "workflow"
+  ]
+}
